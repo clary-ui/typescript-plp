@@ -15,7 +15,7 @@ plp for cs 330
 - [More on Data Types](#more-on-data-types)
 
 **PLP 3**
-6. [If/Else, Switch, Logical Operators](#ifelse-switch-logical-operators)
+- [If/Else, Switch, Logical Operators](#ifelse-switch-logical-operators)
 
 **PLP 4**
 - 
