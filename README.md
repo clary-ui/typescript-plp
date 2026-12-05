@@ -93,3 +93,19 @@ TypeScript uses pass-by-value when passing arguments to functions. This can be t
 
 
 Here are Functions Code Examples: [Functions.ts](https://github.com/clary-ui/typescript-plp/blob/main/functions.ts)
+
+# Classes and 
+
+# **Objects and Inheritance**
+
+TypeScript supports objects, which store related information together using properties and methods. Objects can be created directly using curly braces or through classes. TypeScript also supports interfaces, which define the expected properties and methods an object should have. Object and property names are case-sensitive. Community conventions generally favor PascalCase for class and interface names, camelCase for object properties, variables, and functions, and descriptive names that explain their purpose.
+
+TypeScript supports methods that provide information about objects. The 'toString()' method converts an object into a string representation. However, the default version does not automatically display all of an object's properties in a readable format. Programmers can override 'toString()' in a class to provide their own output. TypeScript also supports methods such as 'valueOf()', which returns an object's primitive value when applicable. These methods come from JavaScript's built-in Object prototype.
+
+TypeScript supports inheritance through classes using the 'extends' keyword. A child class inherits the properties and methods of its parent class and can add new ones or override existing methods. The 'super' keyword allows a child class to call methods or the constructor of its parent class. TypeScript does not support multiple class inheritance, meaning a class can only extend one parent class. However, it supports implementing multiple interfaces and using mixins to combine functionality from different classes.
+
+TypeScript supports method overriding and function overloading. Method overriding happens when a child class provides its own implementation of a method inherited from its parent. When a method with the same name is called on an object, TypeScript uses the implementation belonging to that object's actual class. TypeScript also supports function and method overloading through multiple function signatures followed by one implementation. Unlike some other languages, TypeScript does not allow multiple separate method implementations with the same name inside one class. Instead, one implementation must handle the different parameter combinations.
+
+TypeScript also supports access modifiers that control how class properties and methods can be accessed. The 'public' modifier allows access from anywhere, 'private' restricts access to the class itself, and 'protected' allows access within the class and its child classes. TypeScript also supports 'readonly' properties, which cannot be reassigned after initialization. Another important feature is that TypeScript uses structural typing. This means that objects are generally considered compatible based on whether they have the required properties and types, rather than requiring them to come from the same class. Interfaces and type aliases can be used to describe object structures without requiring a class.
+
+
