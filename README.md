@@ -6,22 +6,22 @@ plp for cs 330
 ## Table of Contents
 
 **PLP 1**
-1. [History](#history)
-2. [Getting Started](#getting-started)
+- [History](#history)
+- [Getting Started](#getting-started)
 
 **PLP 2**
-3. [Naming Conventions](#naming-conventions)
-4. [Reserved Words](#reserved-words)
-5. [More on Data Types](#more-on-data-types)
+- [Naming Conventions](#naming-conventions)
+- [Reserved Words](#reserved-words)
+- [More on Data Types](#more-on-data-types)
 
 **PLP 3**
 6. [If/Else, Switch, Logical Operators](#ifelse-switch-logical-operators)
 
 **PLP 4**
-- Coming soon
+- 
 
 **PLP 5**
-- Coming soon
+- 
 
 ---
 
