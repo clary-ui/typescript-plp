@@ -1,6 +1,32 @@
 # typescript-plp
 plp for cs 330
 
+# PLP for CS 330
+
+## Table of Contents
+
+**PLP 1**
+1. [History](#history)
+2. [Getting Started](#getting-started)
+
+**PLP 2**
+3. [Naming Conventions](#naming-conventions)
+4. [Reserved Words](#reserved-words)
+5. [More on Data Types](#more-on-data-types)
+
+**PLP 3**
+6. [If/Else, Switch, Logical Operators](#ifelse-switch-logical-operators)
+
+**PLP 4**
+- Coming soon
+
+**PLP 5**
+- Coming soon
+
+---
+
+# History
+
 # History 
 TypeScript was created by Anders Hejlsberg and released by Microsoft in 2012. It works with JavaScript, so it is most commonly used for websites and applications, but it can do anything JavaScript can do. It was created to add types to JavaScript and to help programmers catch errors earlier. TypeScript is ultimately compiled into JavaScript and run as JavaScript after it is checked. The base of what I'm learning will be JavaScript, which I will use a lot of W3Schools for (https://www.w3schools.com/js/default.asp). From there, I will use the TypeScript Handbook (https://www.typescriptlang.org/docs/handbook/?utm_source=chatgpt.com) and more W3Schools (https://www.w3schools.com/typescript/index.php).
 
