@@ -75,3 +75,20 @@ TypeScript supports 'switch' statements, which compare one value against multipl
 The 'break' keyword is generally used after each case to exit the switch statement. Without it, the program continues into the following cases, even if they do not match. This is called fall-through. The final case does not require a break. The 'continue' keyword does not evaluate other switch cases. It is used with loops to skip to the next iteration. However, a switch inside a loop can use 'continue' to move to the next loop iteration.
 
 Here are If/Else, Switch, Logical Operators Code Examples: [IfElseSwitchLogicalOperators.ts]([https://github.com/clary-ui/typescript-plp/blob/main/dataTypes.ts](https://github.com/clary-ui/typescript-plp/tree/main))
+
+#title 
+
+# **Functions**
+
+TypeScript supports functions that accept parameters and return values. A function can take two numbers, multiply them, and return the result. The 'function' keyword is used to declare a function, and 'return' sends the result back to where the function was called. Type annotations can specify that the parameters and return value must be numbers.
+
+TypeScript supports recursive functions, which are functions that call themselves. A factorial function is one common example. It multiplies a number by the factorial of the number immediately before it. A base case is required to stop the function from calling itself indefinitely. For example, the factorial of 1 is 1, which gives the recursion a stopping point.
+
+TypeScript normally returns one value from a function at a time. However, it can return multiple values together using an array or tuple. A tuple is an array with a defined number of elements and types. For example, a function can accept a string, split it into two smaller strings, and return both strings together in a tuple.
+
+TypeScript allows programmers to call functions and store their returned values in variables. These variables can then be used in other calculations or printed to the console. The variable's type can be inferred from the function's return type, or it can be declared explicitly. This is similar to Java, where a method's returned value can be assigned to a variable.
+
+TypeScript uses pass-by-value when passing arguments to functions. This can be tested by passing a variable into a function and changing the parameter inside the function. If the original variable does not change, the value was passed by value. Objects and arrays work slightly differently because their references are passed by value. This means a function can modify the contents of an object or array, but assigning the parameter to a completely different object will not change the original variable. 
+
+
+Here are Functions Code Examples: Functions.ts
