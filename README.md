@@ -92,11 +92,9 @@ TypeScript allows programmers to call functions and store their returned values 
 TypeScript uses pass-by-value when passing arguments to functions. This can be tested by passing a variable into a function and changing the parameter inside the function. If the original variable does not change, the value was passed by value. Objects and arrays work slightly differently because their references are passed by value. This means a function can modify the contents of an object or array, but assigning the parameter to a completely different object will not change the original variable. 
 
 
-Here are Functions Code Examples: [Functions.ts](https://github.com/clary-ui/typescript-plp/blob/main/functions.ts)
+Here are Functions Code Examples: [Functions.ts](https://github.com/clary-ui/typescript-plp/blob/main/functions.ts) 
 
-# Classes and 
-
-# **Objects and Inheritance**
+# Classes and Inheritance
 
 TypeScript supports objects, which store related information together using properties and methods. Objects can be created directly using curly braces or through classes. TypeScript also supports interfaces, which define the expected properties and methods an object should have. Object and property names are case-sensitive. Community conventions generally favor PascalCase for class and interface names, camelCase for object properties, variables, and functions, and descriptive names that explain their purpose.
 
@@ -109,3 +107,4 @@ TypeScript supports method overriding and function overloading. Method overridin
 TypeScript also supports access modifiers that control how class properties and methods can be accessed. The 'public' modifier allows access from anywhere, 'private' restricts access to the class itself, and 'protected' allows access within the class and its child classes. TypeScript also supports 'readonly' properties, which cannot be reassigned after initialization. Another important feature is that TypeScript uses structural typing. This means that objects are generally considered compatible based on whether they have the required properties and types, rather than requiring them to come from the same class. Interfaces and type aliases can be used to describe object structures without requiring a class.
 
 
+Here are Classes and Inheritance Code Examples: [classInheritance.ts](https://github.com/clary-ui/typescript-plp/blob/main/classInheritance.ts)
