@@ -18,10 +18,10 @@ plp for cs 330
 - [If/Else, Switch, Logical Operators](#ifelse-switch-logical-operators)
 
 **PLP 4**
-- 
+- [Functions](#functions)
 
 **PLP 5**
-- 
+- [Classes and Inheritance](#classes-and-inheritance)
 
 **Sources**
 - Sources
